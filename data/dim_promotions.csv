@@ -1,0 +1,8 @@
+promotion_type,promo_id
+None,0
+Bundle,1
+Discount20,2
+Discount30,3
+Discount10,4
+Loyalty,5
+Buy1Get1,6
